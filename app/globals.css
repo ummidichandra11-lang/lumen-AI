@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #f8fafc;
+  color: #0f172a;
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+/* Highlight flash when clicking an inline citation to jump to References */
+@keyframes citation-flash {
+  0% {
+    background-color: #e0e7ff;
+    box-shadow: 0 0 0 2px #6366f1;
+  }
+  100% {
+    background-color: #ffffff;
+    box-shadow: 0 0 0 0 transparent;
+  }
+}
+
+.source-highlight {
+  animation: citation-flash 1.8s ease-out;
+}
